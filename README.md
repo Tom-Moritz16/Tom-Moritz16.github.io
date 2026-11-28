@@ -1,1 +1,1 @@
-# Tom-Moritz16.github.io
+Personal app. No data is collected.
